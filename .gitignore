@@ -1,0 +1,5 @@
+*.apk
+*.p12
+*.bundle
+node_modules/
+__pycache__/
